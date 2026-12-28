@@ -9,6 +9,7 @@
 **احكي لكمبيوترك، وهو بينفّذ**
 
 [![Download](https://img.shields.io/badge/Download_for_Windows-1.0.0-1763e6?style=for-the-badge)](https://github.com/lutfi76a/sky-hub/releases/latest)
+[![Video](https://img.shields.io/badge/Watch_the_video-3:02-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/9KkpAF23hu0)
 [![YouTube](https://img.shields.io/badge/YouTube-My_channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@lutfi76alhamed13)
 
 [English](#english) · [العربية](#arabic)
